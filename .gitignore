@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# scraper raw HTML dump (~7.6 GB; regenerable via run_scrape.py)
+data/raw_html/
+scrape.log
