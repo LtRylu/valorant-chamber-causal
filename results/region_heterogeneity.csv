@@ -1,0 +1,10 @@
+stratum_kind,stratum,pre_n,post_n,pre_weeks,outcome,level_shift,se,p,n_obs,note
+region_bucket,Americas,0,214,0,—,,,,0,skipped: insufficient pre-period coverage
+region_bucket,EMEA,0,27,0,—,,,,0,skipped: insufficient pre-period coverage
+region_bucket,GameChangers,493,465,7,chamber_pick_rate,-0.8538955875752852,0.040428390127467094,5.080232689638131e-99,22,
+region_bucket,GameChangers,493,465,7,sentinel_entropy,0.480769019112669,0.1720037422903157,0.005188239546472614,22,
+region_bucket,GameChangers,493,465,7,def_winrate,-0.04399137270453847,0.01729167770999233,0.010956669001332601,22,
+region_bucket,Other,81,92,3,chamber_pick_rate,-0.5117132129940477,0.0241995059661227,3.028765029731458e-99,7,
+region_bucket,Other,81,92,3,sentinel_entropy,-0.45476912814830495,0.08067065694786058,1.7268193592864007e-08,7,
+region_bucket,Other,81,92,3,def_winrate,-0.05488896586576297,0.014118641448319893,0.00010120085291090192,7,
+region_bucket,Pacific,0,356,0,—,,,,0,skipped: insufficient pre-period coverage

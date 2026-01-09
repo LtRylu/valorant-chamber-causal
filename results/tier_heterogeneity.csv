@@ -1,0 +1,10 @@
+stratum_kind,stratum,pre_n,post_n,pre_weeks,outcome,level_shift,se,p,n_obs,note
+tier,Challengers,0,187,0,—,,,,0,skipped: insufficient pre-period coverage
+tier,GameChangers,493,465,7,chamber_pick_rate,-0.8538955875752852,0.040428390127467094,5.080232689638131e-99,22,
+tier,GameChangers,493,465,7,sentinel_entropy,0.480769019112669,0.1720037422903157,0.005188239546472614,22,
+tier,GameChangers,493,465,7,def_winrate,-0.04399137270453847,0.01729167770999233,0.010956669001332601,22,
+tier,Other,0,14,0,—,,,,0,skipped: insufficient pre-period coverage
+tier,VCT_Intl,81,84,3,chamber_pick_rate,-0.5367132129940477,0.02542395628316405,6.365376589129373e-99,7,
+tier,VCT_Intl,81,84,3,sentinel_entropy,-0.5075165828780577,0.09136483568508232,2.7787418743579156e-08,7,
+tier,VCT_Intl,81,84,3,def_winrate,0.015586147256408889,0.00568034907556743,0.006071932315687902,7,
+tier,VCT_Regional,0,404,0,—,,,,0,skipped: insufficient pre-period coverage
